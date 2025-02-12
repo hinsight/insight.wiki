@@ -1,5 +1,3 @@
-Where Data Speaks, Rankings Lead.
-
 ## Scope
 
 ### Github
