@@ -20,3 +20,7 @@
 - prompts
 - models
 - applications
+
+---
+
+More ideas and implementations...
