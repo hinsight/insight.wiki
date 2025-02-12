@@ -1,6 +1,4 @@
-# Hinsight
-
-> Where Data Speaks, Rankings Lead.
+Where Data Speaks, Rankings Lead.
 
 ## Scope
 
